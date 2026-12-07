@@ -898,7 +898,7 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 5232571	ConfigurableLifetime	version-0.7	Configurable Lifetime	Configurable lifetime	7.0.0	0.7.0.0	eMka.ModSettings			
 5232571	ConfigurableLifetime	version-0.7	Configurable Lifetime	Configurable lifetime	7.0.0	0.7.0.0	Harmony			
 5237083	StreamGaugeTracker		Stream Gauge Tracker	Stream Gauge Tracker	7.0.0	0.7.0.0	TimberUi			
-5238039	Timberborn.universal.Translate		zzz Mods Universal Translate	Mods Universal Translate	2026.12.50	0.1				
+5238039	Timberborn.universal.Translate		zzz Mods Universal Translate	Mods Universal Translate	2026.12.60	0.1				
 5240798	Grauschweif.MapElements		Grauschweif	Grauschweif's Map Elements	0.2.1	0.7.10.0				
 5241515	Timberborn.CapitanMaxwell.CustomNameList		Custom Name List	Custom Beavers Name List	2.0	0.0.0.0				
 5242703	ExtendedBuilderReach	version-1.0	Extended Builder Reach	Extended Builder Reach	10.0.4	1.0.0	eMka.ModSettings			
@@ -1669,14 +1669,15 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 6403141	Calloatti.SettlementPanelTweaks	Version-1.1	Settlement Panel Tweaks	Settlement Panel Tweaks	1.0.1	1.1.2.4	Harmony			
 6408405	Barbara.Timberbar		Timberbar	TimberBar	0.0.121	1.1.2.4	ModdableToolGroups	10.4.0		
 6408405	Barbara.Timberbar		Timberbar	TimberBar	0.0.121	1.1.2.4	Harmony	2.3.3		
-6409168	acalc79.AlternativeWeatherSystem		Alternative Weather System (AWS)	Alternative Weather System (AWS)	2.0.2	1.0.0	TimberUi	11.0.1		
-6409168	acalc79.AlternativeWeatherSystem		Alternative Weather System (AWS)	Alternative Weather System (AWS)	2.0.2	1.0.0	Harmony	2.4.1		
-6409186	acalc79.HardcoreSettings		Hardcore Settings (HS)	Hardcore Settings (HS)	1.5.1	1.0.0	TimberUi	11.0.1		
-6409209	acalc79.ExtremeDifficulties		Extreme Difficulties (ED)	Extreme Difficulties (ED)	1.3.5	1.0.3.0			acalc79.HardcoreSettings	1.0.0
-6409209	acalc79.ExtremeDifficulties		Extreme Difficulties (ED)	Extreme Difficulties (ED)	1.3.5	1.0.3.0			acalc79.AlternativeWeatherSystem	2.0.0
-6409218	acalc79.UITweaks		UI Tweaks (UIT)	UI Tweaks (UIT)	0.6.3	1.1.2.0	Harmony	2.4.1		
-6409218	acalc79.UITweaks		UI Tweaks (UIT)	UI Tweaks (UIT)	0.6.3	1.1.2.0	eMka.ModSettings	1.1.1.0		
-6409218	acalc79.UITweaks		UI Tweaks (UIT)	UI Tweaks (UIT)	0.6.3	1.1.2.0	TimberUi	11.0.1		
+6409168	acalc79.AlternativeWeatherSystem		Alternative Weather System (AWS)	Alternative Weather System (AWS)	2.1.0	1.0.0	TimberUi	11.0.1		
+6409168	acalc79.AlternativeWeatherSystem		Alternative Weather System (AWS)	Alternative Weather System (AWS)	2.1.0	1.0.0	Harmony	2.4.1		
+6409186	acalc79.HardcoreSettings		Hardcore Settings (HS)	Hardcore Settings (HS)	1.5.2	1.0.0	Harmony	2.4.1		
+6409186	acalc79.HardcoreSettings		Hardcore Settings (HS)	Hardcore Settings (HS)	1.5.2	1.0.0	TimberUi	11.0.1		
+6409209	acalc79.ExtremeDifficulties		Extreme Difficulties (ED)	Extreme Difficulties (ED)	1.3.6	1.0.3.0			acalc79.HardcoreSettings	1.0.0
+6409209	acalc79.ExtremeDifficulties		Extreme Difficulties (ED)	Extreme Difficulties (ED)	1.3.6	1.0.3.0			acalc79.AlternativeWeatherSystem	2.0.0
+6409218	acalc79.UITweaks		UI Tweaks (UIT)	UI Tweaks (UIT)	0.7.0	1.1.2.0	Harmony	2.4.1		
+6409218	acalc79.UITweaks		UI Tweaks (UIT)	UI Tweaks (UIT)	0.7.0	1.1.2.0	eMka.ModSettings	1.1.1.0		
+6409218	acalc79.UITweaks		UI Tweaks (UIT)	UI Tweaks (UIT)	0.7.0	1.1.2.0	TimberUi	11.0.1		
 6416454	Blacksteam		Better Impermeable Power Shaft	Better Impermeable Power Shaft	1.1	1.1.0.0	Harmony			
 6420066	DarkLord7854.DynamiteDepth		Dynamite Depth View	Dynamite Depth View	1.0.1	1.1.2.4				
 6422554	Blacksteam.VerticalTubewayFreeStacking		Better Vertical Tubeway	Better Vertical Tubeway	1.0	1.1.0.0	Harmony			
@@ -1798,6 +1799,6 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 6563460	OverhangFillers		Overhang Fillers	Overhang Fillers	0.3.0	1.0.0.0				
 6565487	MessHall		Mess Hall	Mess Hall	1.0.0	1.1.0.0	Harmony	2.4.1		
 6565496	BuildAfterClearing		Build After Clearing	Build After Clearing	1.0.0	1.1.0.0	Harmony	2.4.1		
-6571191	Adari.Akumulatory		Akumulatory	Accumulators	0.3.0	1.0.12.3	Harmony	2.4.1		
-6571191	Adari.Akumulatory		Akumulatory	Accumulators	0.3.0	1.0.12.3	ModdableToolGroups	10.0.0		
+6571191	Adari.Akumulatory		Akumulatory	Accumulators	0.3.1	1.0.12.3	Harmony	2.4.1		
+6571191	Adari.Akumulatory		Akumulatory	Accumulators	0.3.1	1.0.12.3	ModdableToolGroups	10.0.0		
 6572672	MaximilianSchwaerzler.HysteresisMod		Sensor Hysteresis	Sensor Hysteresis	1.0.0	1.0.0.0				
