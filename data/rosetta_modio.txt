@@ -254,12 +254,10 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 3229481	Timberborn.IgorZ.Automation	version-1.1	Advanced Automation	Advanced Automation	4.12.1	1.1.1.1	Harmony	2.3.3		
 3229481	Timberborn.IgorZ.Automation	version-1.1	Advanced Automation	Advanced Automation	4.12.1	1.1.1.1	eMka.ModSettings	1.0.6.0		
 3229481	Timberborn.IgorZ.Automation	version-1.1	Advanced Automation	Advanced Automation	4.12.1	1.1.1.1	Timberborn.IgorZ.CustomTools	1.1.1		
-3278662	Battery.PowerShaftExtensions	version-0.6	Power Shaft Extensions	Power Shaft Extensions	2.1.0.5	0.6.1.0	TimberApi	0.7.5.0		
-3278662	Battery.PowerShaftExtensions	version-1.0	Power Shaft Extensions	Power Shaft Extensions	4.0.0	1.0.12.5	ModdableToolGroups	10.4.3		
-3278662	Battery.PowerShaftExtensions	version-1.0	Power Shaft Extensions	Power Shaft Extensions	4.0.0	1.0.12.5			LeafCoats	
-3278662	Battery.PowerShaftExtensions	version-1.0	Power Shaft Extensions	Power Shaft Extensions	4.0.0	1.0.12.5			Emberpelts	
-3278662	Battery.PowerShaftExtensions	version-1.0	Power Shaft Extensions	Power Shaft Extensions	4.0.0	1.0.12.5			Lapantoufleagic.WhitepawsFaction	
-3278662	Battery.PowerShaftExtensions	version-0.7	Power Shaft Extensions	Power Shaft Extensions	3.0.0	0.7.9.3	TimberApi	0.7.12.2		
+3278662	Battery.PowerShaftExtensions		Power Shaft Extensions	Power Shaft Extensions	4.0.1	1.0.12.5	ModdableToolGroups	10.4.3		
+3278662	Battery.PowerShaftExtensions		Power Shaft Extensions	Power Shaft Extensions	4.0.1	1.0.12.5			LeafCoats	
+3278662	Battery.PowerShaftExtensions		Power Shaft Extensions	Power Shaft Extensions	4.0.1	1.0.12.5			Emberpelts	
+3278662	Battery.PowerShaftExtensions		Power Shaft Extensions	Power Shaft Extensions	4.0.1	1.0.12.5			Lapantoufleagic.WhitepawsFaction	
 3290480	TBMPL.LargeDistricts		TBMPL | Large Districts	Large Districts &amp; Longer Routes	6.2.0	0.6.4.0	TBMPL.Core	6.2.0		
 3305628	battery.DirtyMouths		Dirty Mouths	Dirty Mouths	2.0.5	0.6.8.0				
 3334503	TBMPL.MoreWorkers		TBMPL | More Workers	More Workers	6.2.3	0.6.5.1	TBMPL.Core	6.3.3		
@@ -898,7 +896,7 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 5232571	ConfigurableLifetime	version-0.7	Configurable Lifetime	Configurable lifetime	7.0.0	0.7.0.0	eMka.ModSettings			
 5232571	ConfigurableLifetime	version-0.7	Configurable Lifetime	Configurable lifetime	7.0.0	0.7.0.0	Harmony			
 5237083	StreamGaugeTracker		Stream Gauge Tracker	Stream Gauge Tracker	7.0.0	0.7.0.0	TimberUi			
-5238039	Timberborn.universal.Translate		zzz Mods Universal Translate	Mods Universal Translate	2026.12.80	0.1				
+5238039	Timberborn.universal.Translate		zzz Mods Universal Translate	Mods Universal Translate	2026.12.90	0.1				
 5240798	Grauschweif.MapElements		Grauschweif	Grauschweif's Map Elements	0.2.1	0.7.10.0				
 5241515	Timberborn.CapitanMaxwell.CustomNameList		Custom Name List	Custom Beavers Name List	2.0	0.0.0.0				
 5242703	ExtendedBuilderReach	version-1.0	Extended Builder Reach	Extended Builder Reach	10.0.4	1.0.0	eMka.ModSettings			
@@ -1639,10 +1637,10 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 6377126	Agroqirax.TimberbornMCP		Timberborn MCP	Timberborn MCP	1.1.2.4.1	1.1.0.0	eMka.ModSettings	1.0.1.0		
 6377132	Agroqirax.TimberbornMCPDevs		Timberborn MCP Dev Tools	Timberborn MCP Devs	0.1.0.0	1.1.0.0	Agroqirax.TimberbornMCP	1.1.2.0.1		
 6383407	Calloatti.HighlightTweaks	version-1.1	Highlight Tweaks	Highlight Tweaks	1.0.1	1.1.2.4	Harmony			
-6384148	TimberPipes		Timber Pipes	Timber Pipes	11.5.0	1.1.1	ModdableTimberborn			
-6384148	TimberPipes		Timber Pipes	Timber Pipes	11.5.0	1.1.1	ModdableToolGroups			
-6384148	TimberPipes		Timber Pipes	Timber Pipes	11.5.0	1.1.1	eMka.ModSettings			
-6384148	TimberPipes		Timber Pipes	Timber Pipes	11.5.0	1.1.1			ExtendedOptionalModSupport	
+6384148	TimberPipes		Timber Pipes	Timber Pipes	11.5.1	1.1.1	ModdableTimberborn			
+6384148	TimberPipes		Timber Pipes	Timber Pipes	11.5.1	1.1.1	ModdableToolGroups			
+6384148	TimberPipes		Timber Pipes	Timber Pipes	11.5.1	1.1.1	eMka.ModSettings			
+6384148	TimberPipes		Timber Pipes	Timber Pipes	11.5.1	1.1.1			ExtendedOptionalModSupport	
 6386689	Calloatti.ImpermeableWall	Version-1.1	Impermeable Wall	Impermeable Wall	1.2.2	1.1.2.4	Harmony			
 6388248	SuperFaction	version-1.1	SuperFaction - Limitless	SuperFaction 1.0-1.1	1.1.0.0	1.1.0.0	Emberpelts	1.0.8.1		
 6388248	SuperFaction	version-1.1	SuperFaction - Limitless	SuperFaction 1.0-1.1	1.1.0.0	1.1.0.0	LeafCoats	1.0.8.1		
@@ -1803,11 +1801,11 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 6571191	Adari.Akumulatory		Akumulatory	Accumulators	0.3.1	1.0.12.3	Harmony	2.4.1		
 6571191	Adari.Akumulatory		Akumulatory	Accumulators	0.3.1	1.0.12.3	ModdableToolGroups	10.0.0		
 6572672	MaximilianSchwaerzler.HysteresisMod		Sensor Hysteresis	Sensor Hysteresis	1.0.0	1.0.0.0				
-6578781	rhexiled.BetterZiplines		Better Ziplines	Better Ziplines	1.0.0	1.1.0.0				
-6581466	BeaverCurrents		Beaver Currents	Beaver Currents	1.2.0	1.0.0.0	Harmony	2.4.1		
-6581466	BeaverCurrents		Beaver Currents	Beaver Currents	1.2.0	1.0.0.0	eMka.ModSettings	1.1.1.0		
-6581506	BeaverBreeze		Beaver Breeze	Beaver Breeze	1.0.0	1.0.0.0	Harmony	2.4.1		
-6581506	BeaverBreeze		Beaver Breeze	Beaver Breeze	1.0.0	1.0.0.0	eMka.ModSettings	1.1.1.0		
+6578781	rhexiled.BetterZiplines		Better Ziplines	Better Ziplines	1.1.0	1.0.0.0				
+6581466	BeaverCurrents		Beaver Currents	Beaver Currents	1.2.1	1.0.0.0	Harmony	2.4.1		
+6581466	BeaverCurrents		Beaver Currents	Beaver Currents	1.2.1	1.0.0.0	eMka.ModSettings	1.1.1.0		
+6581506	BeaverBreeze		Beaver Breeze	Beaver Breeze	1.1.0	1.0.0.0	Harmony	2.4.1		
+6581506	BeaverBreeze		Beaver Breeze	Beaver Breeze	1.1.0	1.0.0.0	eMka.ModSettings	1.1.1.0		
 6582087	AutonomousFactories		Autonomous Factories	Autonomous Factories	11.0.0	1.1.1	ConveyorBelt			
 6582087	AutonomousFactories		Autonomous Factories	Autonomous Factories	11.0.0	1.1.1	TimberPipes			
 6582087	AutonomousFactories		Autonomous Factories	Autonomous Factories	11.0.0	1.1.1			ModdedFactionsBuildingSupport	
