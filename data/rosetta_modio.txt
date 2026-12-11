@@ -896,7 +896,7 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 5232571	ConfigurableLifetime	version-0.7	Configurable Lifetime	Configurable lifetime	7.0.0	0.7.0.0	eMka.ModSettings			
 5232571	ConfigurableLifetime	version-0.7	Configurable Lifetime	Configurable lifetime	7.0.0	0.7.0.0	Harmony			
 5237083	StreamGaugeTracker		Stream Gauge Tracker	Stream Gauge Tracker	7.0.0	0.7.0.0	TimberUi			
-5238039	Timberborn.universal.Translate		zzz Mods Universal Translate	Mods Universal Translate	2026.12.90	0.1				
+5238039	Timberborn.universal.Translate		zzz Mods Universal Translate	Mods Universal Translate	2026.12.110	0.1				
 5240798	Grauschweif.MapElements		Grauschweif	Grauschweif's Map Elements	0.2.1	0.7.10.0				
 5241515	Timberborn.CapitanMaxwell.CustomNameList		Custom Name List	Custom Beavers Name List	2.0	0.0.0.0				
 5242703	ExtendedBuilderReach	version-1.0	Extended Builder Reach	Extended Builder Reach	10.0.4	1.0.0	eMka.ModSettings			
@@ -1801,12 +1801,17 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 6571191	Adari.Akumulatory		Akumulatory	Accumulators	0.3.1	1.0.12.3	Harmony	2.4.1		
 6571191	Adari.Akumulatory		Akumulatory	Accumulators	0.3.1	1.0.12.3	ModdableToolGroups	10.0.0		
 6572672	MaximilianSchwaerzler.HysteresisMod		Sensor Hysteresis	Sensor Hysteresis	1.0.0	1.0.0.0				
-6578781	rhexiled.BetterZiplines		Better Ziplines	Better Ziplines	1.1.0	1.0.0.0				
-6581466	BeaverCurrents		Beaver Currents	Beaver Currents	1.2.1	1.0.0.0	Harmony	2.4.1		
-6581466	BeaverCurrents		Beaver Currents	Beaver Currents	1.2.1	1.0.0.0	eMka.ModSettings	1.1.1.0		
+6578781	rhexiled.BetterZiplines	version-1.0	Better and Customizable Ziplines	Better and Customizable Ziplines	2.1.0	1.0.0.0	Harmony			
+6578781	rhexiled.BetterZiplines	version-1.0	Better and Customizable Ziplines	Better and Customizable Ziplines	2.1.0	1.0.0.0	eMka.ModSettings			
+6578781	rhexiled.BetterZiplines	version-1.1	Better and Customizable Ziplines	Better and Customizable Ziplines	2.1.0	1.1.0.0	Harmony			
+6578781	rhexiled.BetterZiplines	version-1.1	Better and Customizable Ziplines	Better and Customizable Ziplines	2.1.0	1.1.0.0	eMka.ModSettings			
+6581466	BeaverCurrents		Beaver Currents	Beaver Currents	1.3.0	1.0.0.0	Harmony	2.4.1		
+6581466	BeaverCurrents		Beaver Currents	Beaver Currents	1.3.0	1.0.0.0	eMka.ModSettings	1.1.1.0		
 6581506	BeaverBreeze		Beaver Breeze	Beaver Breeze	1.1.0	1.0.0.0	Harmony	2.4.1		
 6581506	BeaverBreeze		Beaver Breeze	Beaver Breeze	1.1.0	1.0.0.0	eMka.ModSettings	1.1.1.0		
 6582087	AutonomousFactories		Autonomous Factories	Autonomous Factories	11.0.0	1.1.1	ConveyorBelt			
 6582087	AutonomousFactories		Autonomous Factories	Autonomous Factories	11.0.0	1.1.1	TimberPipes			
 6582087	AutonomousFactories		Autonomous Factories	Autonomous Factories	11.0.0	1.1.1			ModdedFactionsBuildingSupport	
 6582087	AutonomousFactories		Autonomous Factories	Autonomous Factories	11.0.0	1.1.1			ModdableRecipes	
+6585720	TimberProfiler		Timber Profiler	Timber Profiler	1.0.0	1.0.0.0	Harmony	2.4.1		
+6585720	TimberProfiler		Timber Profiler	Timber Profiler	1.0.0	1.0.0.0	eMka.ModSettings	1.1.1.0		
