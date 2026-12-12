@@ -896,7 +896,7 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 5232571	ConfigurableLifetime	version-0.7	Configurable Lifetime	Configurable lifetime	7.0.0	0.7.0.0	eMka.ModSettings			
 5232571	ConfigurableLifetime	version-0.7	Configurable Lifetime	Configurable lifetime	7.0.0	0.7.0.0	Harmony			
 5237083	StreamGaugeTracker		Stream Gauge Tracker	Stream Gauge Tracker	7.0.0	0.7.0.0	TimberUi			
-5238039	Timberborn.universal.Translate		zzz Mods Universal Translate	Mods Universal Translate	2026.12.110	0.1				
+5238039	Timberborn.universal.Translate		zzz Mods Universal Translate	Mods Universal Translate	2026.12.120	0.1				
 5240798	Grauschweif.MapElements		Grauschweif	Grauschweif's Map Elements	0.2.1	0.7.10.0				
 5241515	Timberborn.CapitanMaxwell.CustomNameList		Custom Name List	Custom Beavers Name List	2.0	0.0.0.0				
 5242703	ExtendedBuilderReach	version-1.0	Extended Builder Reach	Extended Builder Reach	10.0.4	1.0.0	eMka.ModSettings			
@@ -1302,7 +1302,7 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 6039527	DynamicTailsBanners		Dynamic Tails & Banners	Dynamic Tails &amp; Banners	10.0.2	1.0.0	ModdableTimberborn	10.1.5		
 6039527	DynamicTailsBanners		Dynamic Tails & Banners	Dynamic Tails &amp; Banners	10.0.2	1.0.0	eMka.ModSettings			
 6039527	DynamicTailsBanners		Dynamic Tails & Banners	Dynamic Tails &amp; Banners	10.0.2	1.0.0	ModdableDecalGroups	10.1.0		
-6052862	ExtendedMapEditor		ExtendedMapEditor	MapEditor XXL	1.0	1.0.5.0				
+6052862	ExtendedMapEditor		ExtendedMapEditor	MapEditor XXL	1.1	1.1.0.0				
 6055111	Agroqirax.Rewards	version-1.0	Cycle Rewards	Cycle Rewards	0.9	1.0.7.0				
 6055111	Agroqirax.Rewards	version-1.1	Cycle Rewards	Cycle Rewards	0.10	1.1.0.0				
 6055671	BeaverChronicles	version-1.0	Beaver Chronicles - Scenarios & Narrative Events	Beaver Chronicles - Scenarios &amp; Narrative Events	10.0.1	1.0.0	ModdableTimberborn	10.6.1		
@@ -1645,6 +1645,10 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 6388248	SuperFaction	version-1.1	SuperFaction - Limitless	SuperFaction 1.0-1.1	1.1.0.0	1.1.0.0	Emberpelts	1.0.8.1		
 6388248	SuperFaction	version-1.1	SuperFaction - Limitless	SuperFaction 1.0-1.1	1.1.0.0	1.1.0.0	LeafCoats	1.0.8.1		
 6388248	SuperFaction	version-1.1	SuperFaction - Limitless	SuperFaction 1.0-1.1	1.1.0.0	1.1.0.0	KnatteAnka.MoreGroups_Paths	1.0.0.1		
+6388248	SuperFaction	SuperFaction/version-1.1.2.4	SuperFaction - Limitless	SuperFaction 1.0-1.1	1.1.2.4	1.1.2.4	Emberpelts	1.0.8.1		
+6388248	SuperFaction	SuperFaction/version-1.1.2.4	SuperFaction - Limitless	SuperFaction 1.0-1.1	1.1.2.4	1.1.2.4	LeafCoats	1.0.8.1		
+6388248	SuperFaction	SuperFaction/version-1.1.2.4	SuperFaction - Limitless	SuperFaction 1.0-1.1	1.1.2.4	1.1.2.4	KnatteAnka.MoreGroups_Paths	1.0.0.1		
+6388248	SuperFaction	SuperFaction/version-1.1.2.4	SuperFaction - Limitless	SuperFaction 1.0-1.1	1.1.2.4	1.1.2.4	ModdableToolGroups	10.1.0		
 6396084	Barbara.RollerCoaster		RollerCoaster	RollerCoaster – Grand Circuit	1.4.69	1.1.2.4				
 6396137	Barbara.FolktailsPlayground		Folktails Playground	Folktails &amp; IronTeeth Playground	1.7.20	1.1.2.4	ModdableToolGroups			
 6396137	Barbara.FolktailsPlayground		Folktails Playground	Folktails &amp; IronTeeth Playground	1.7.20	1.1.2.4	ModdableTimberborn	11.1.2		
@@ -1805,10 +1809,10 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 6578781	rhexiled.BetterZiplines	version-1.0	Better and Customizable Ziplines	Better and Customizable Ziplines	2.1.0	1.0.0.0	eMka.ModSettings			
 6578781	rhexiled.BetterZiplines	version-1.1	Better and Customizable Ziplines	Better and Customizable Ziplines	2.1.0	1.1.0.0	Harmony			
 6578781	rhexiled.BetterZiplines	version-1.1	Better and Customizable Ziplines	Better and Customizable Ziplines	2.1.0	1.1.0.0	eMka.ModSettings			
-6581466	BeaverCurrents		Beaver Currents	Beaver Currents	1.3.0	1.0.0.0	Harmony	2.4.1		
-6581466	BeaverCurrents		Beaver Currents	Beaver Currents	1.3.0	1.0.0.0	eMka.ModSettings	1.1.1.0		
-6581506	BeaverBreeze		Beaver Breeze	Beaver Breeze	1.1.0	1.0.0.0	Harmony	2.4.1		
-6581506	BeaverBreeze		Beaver Breeze	Beaver Breeze	1.1.0	1.0.0.0	eMka.ModSettings	1.1.1.0		
+6581466	BeaverCurrents		Beaver Currents	Beaver Currents	1.4.0	1.0.0.0	Harmony	2.4.1		
+6581466	BeaverCurrents		Beaver Currents	Beaver Currents	1.4.0	1.0.0.0	eMka.ModSettings	1.1.1.0		
+6581506	BeaverBreeze		Beaver Breeze	Beaver Breeze	1.1.1	1.0.0.0	Harmony	2.4.1		
+6581506	BeaverBreeze		Beaver Breeze	Beaver Breeze	1.1.1	1.0.0.0	eMka.ModSettings	1.1.1.0		
 6582087	AutonomousFactories		Autonomous Factories	Autonomous Factories	11.0.0	1.1.1	ConveyorBelt			
 6582087	AutonomousFactories		Autonomous Factories	Autonomous Factories	11.0.0	1.1.1	TimberPipes			
 6582087	AutonomousFactories		Autonomous Factories	Autonomous Factories	11.0.0	1.1.1			ModdedFactionsBuildingSupport	
