@@ -1745,9 +1745,9 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 6490587	archipelago	version-1.1	Archipelago	Archipelago: Naval Expansion	1.1.0-0.2.0	1.1.0.0			ModdableWeathers	
 6490587	archipelago	version-1.1	Archipelago	Archipelago: Naval Expansion	1.1.0-0.2.0	1.1.0.0			acalc79.AlternativeWeatherSystem	
 6490587	archipelago	version-1.1	Archipelago	Archipelago: Naval Expansion	1.1.0-0.2.0	1.1.0.0			timberatlas	
-6494166	acalc79.PerformancePlus		Performance Plus (P+)	Performance Plus (P+)	1.0.1	1.1.2.0	Harmony	2.4.1		
-6494166	acalc79.PerformancePlus		Performance Plus (P+)	Performance Plus (P+)	1.0.1	1.1.2.0	T3MP	1.2.5		
-6494166	acalc79.PerformancePlus		Performance Plus (P+)	Performance Plus (P+)	1.0.1	1.1.2.0	eMka.ModSettings	1.1.1.0		
+6494166	acalc79.PerformancePlus		Performance Plus (P+)	Performance Plus (P+)	1.1.0	1.1.2.0	Harmony	2.4.1		
+6494166	acalc79.PerformancePlus		Performance Plus (P+)	Performance Plus (P+)	1.1.0	1.1.2.0	T3MP	1.2.5		
+6494166	acalc79.PerformancePlus		Performance Plus (P+)	Performance Plus (P+)	1.1.0	1.1.2.0	eMka.ModSettings	1.1.1.0		
 6496987	AllRev.PathRangeOptimizer		Path Range Optimizer	Path Range Optimizer	0.6.2.0	1.1.0.0	eMka.ModSettings	1.0.13.0		
 6496987	AllRev.PathRangeOptimizer		Path Range Optimizer	Path Range Optimizer	0.6.2.0	1.1.0.0	Harmony	2.4.1		
 6497105	Barbara.MerryChristmasBeavers		Merry Christmas Beavers	MerryChristmasBeavers	0.1.42.3	1.1.2.4	RealLights			
@@ -1822,3 +1822,10 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 6590790	BuildingRules		Building Rules	Building Rules	1.0.0	1.0.0.0	Harmony	2.4.1		
 6590790	BuildingRules		Building Rules	Building Rules	1.0.0	1.0.0.0	eMka.ModSettings	1.1.1.0		
 6596855	TimberReload		Timber Reload	Timber Reload	1.0.1	1.0.0.0	Harmony	2.4.1		
+6613373	acalc79.TrulySeparateMultiplayer		Truly Separate Multiplayer (TSM)	Truly Separate Multiplayer (TSM)	0.1.5	1.1.2.0	Harmony	2.4.1		
+6613373	acalc79.TrulySeparateMultiplayer		Truly Separate Multiplayer (TSM)	Truly Separate Multiplayer (TSM)	0.1.5	1.1.2.0	eMka.ModSettings	1.1.1.0		
+6613373	acalc79.TrulySeparateMultiplayer		Truly Separate Multiplayer (TSM)	Truly Separate Multiplayer (TSM)	0.1.5	1.1.2.0	gamemodes	1.1.0-1.6.0		
+6613373	acalc79.TrulySeparateMultiplayer		Truly Separate Multiplayer (TSM)	Truly Separate Multiplayer (TSM)	0.1.5	1.1.2.0	beaverbuddies	1.1.0-1.12.0		
+6613373	acalc79.TrulySeparateMultiplayer		Truly Separate Multiplayer (TSM)	Truly Separate Multiplayer (TSM)	0.1.5	1.1.2.0	TImprove4Ui	11.0.2		
+6614662	SpiralPump		Spiral Pump	Spiral Pump	11.0.0	1.1.1	TimberUi			
+6614662	SpiralPump		Spiral Pump	Spiral Pump	11.0.0	1.1.1			ModdedFactionsBuildingSupport	
