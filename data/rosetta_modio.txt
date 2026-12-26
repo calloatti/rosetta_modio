@@ -1827,12 +1827,17 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 6613373	acalc79.TrulySeparateMultiplayer		Truly Separate Multiplayer (TSM)	Truly Separate Multiplayer (TSM)	0.1.5	1.1.2.0	gamemodes	1.1.0-1.6.0		
 6613373	acalc79.TrulySeparateMultiplayer		Truly Separate Multiplayer (TSM)	Truly Separate Multiplayer (TSM)	0.1.5	1.1.2.0	beaverbuddies	1.1.0-1.12.0		
 6613373	acalc79.TrulySeparateMultiplayer		Truly Separate Multiplayer (TSM)	Truly Separate Multiplayer (TSM)	0.1.5	1.1.2.0	TImprove4Ui	11.0.2		
-6614662	SpiralPump		Spiral Pump	Spiral Pump	11.0.0	1.1.1	TimberUi			
-6614662	SpiralPump		Spiral Pump	Spiral Pump	11.0.0	1.1.1			ModdedFactionsBuildingSupport	
+6614662	SpiralPump		Spiral Pump	Spiral Pump	11.0.1	1.1.1	TimberUi			
+6614662	SpiralPump		Spiral Pump	Spiral Pump	11.0.1	1.1.1			ModdedFactionsBuildingSupport	
 6620059	ChristmasGift		Christmas Gift	Christmas Gift	11.0.0	1.1.1				
 6620592	LocalAI.LoadSpeed		Load Speed	Load Speed	0.17.8	1.1.2.9	Harmony	2.4.1		
 6620592	LocalAI.LoadSpeed		Load Speed	Load Speed	0.17.8	1.1.2.9	eMka.ModSettings	1.1.1.0		
-6620613	LocalAI.TimberbornAttachedStorage		Attached Storage	Attached Storage	0.4.4.1	1.1.2.9	Harmony	2.4.1		
-6620676	Isaac.DecorAndLeisure		Decor and Leisure	Decor and Leisure	0.30.7	1.1.2.9				
+6620613	LocalAI.TimberbornAttachedStorage		Attached Storage	Attached Storage	0.4.5.0	1.1.2.9	Harmony	2.4.1		
+6620613	LocalAI.TimberbornAttachedStorage		Attached Storage	Attached Storage	0.4.5.0	1.1.2.9			LocalAI.TimberbornBetterToolbar	0.6.8.0
+6620676	Isaac.DecorAndLeisure		Decor and Leisure	Decor and Leisure	0.31.3	1.1.2.9			LocalAI.TimberbornBetterToolbar	0.6.8.0
 6620682	LocalAI.TimberbornSettlementStats		Settlement Stats	Settlement Stats	0.6.0.0	1.1.2.9	Harmony	2.4.1		
-6620685	LocalAI.TimberbornBetterToolbar		Better Toolbar	Better Toolbar	0.6.8.0	1.1.2.9	Harmony	2.4.1		
+6620685	LocalAI.TimberbornBetterToolbar		Better Toolbar	Better Toolbar	0.6.11.0	1.1.2.9	Harmony	2.4.1		
+6621391	LocalAI.NewStairs		New Stairs	New Stairs	0.1.1.2	1.1.2.9			LocalAI.TimberbornBetterToolbar	0.6.8.0
+6621396	LocalAI.ReinforcedDams		Reinforced Dams	Reinforced Dams	0.2.4.1	1.1.2.9	Harmony	2.4.1		
+6621396	LocalAI.ReinforcedDams		Reinforced Dams	Reinforced Dams	0.2.4.1	1.1.2.9			eMka.ModSettings	1.1.1
+6621396	LocalAI.ReinforcedDams		Reinforced Dams	Reinforced Dams	0.2.4.1	1.1.2.9			LocalAI.TimberbornBetterToolbar	0.6.8.0
