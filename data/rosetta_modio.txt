@@ -1830,14 +1830,21 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 6614662	SpiralPump		Spiral Pump	Spiral Pump	11.0.1	1.1.1	TimberUi			
 6614662	SpiralPump		Spiral Pump	Spiral Pump	11.0.1	1.1.1			ModdedFactionsBuildingSupport	
 6620059	ChristmasGift		Christmas Gift	Christmas Gift	11.0.0	1.1.1				
-6620592	LocalAI.LoadSpeed		Load Speed	Load Speed	0.17.8	1.1.2.9	Harmony	2.4.1		
-6620592	LocalAI.LoadSpeed		Load Speed	Load Speed	0.17.8	1.1.2.9	eMka.ModSettings	1.1.1.0		
-6620613	LocalAI.TimberbornAttachedStorage		Attached Storage	Attached Storage	0.4.5.0	1.1.2.9	Harmony	2.4.1		
-6620613	LocalAI.TimberbornAttachedStorage		Attached Storage	Attached Storage	0.4.5.0	1.1.2.9			LocalAI.TimberbornBetterToolbar	0.6.8.0
+6620592	LocalAI.LoadSpeed		Load Speed	Load Speed	0.17.17	1.1.2.9	Harmony	2.4.1		
+6620592	LocalAI.LoadSpeed		Load Speed	Load Speed	0.17.17	1.1.2.9	eMka.ModSettings	1.1.1.0		
+6620613	LocalAI.TimberbornAttachedStorage		Attached Storage	Attached Storage	0.4.6.3	1.1.2.9	Harmony	2.4.1		
+6620613	LocalAI.TimberbornAttachedStorage		Attached Storage	Attached Storage	0.4.6.3	1.1.2.9			LocalAI.TimberbornBetterToolbar	0.6.8.0
 6620676	Isaac.DecorAndLeisure		Decor and Leisure	Decor and Leisure	0.31.3	1.1.2.9			LocalAI.TimberbornBetterToolbar	0.6.8.0
-6620682	LocalAI.TimberbornSettlementStats		Settlement Stats	Settlement Stats	0.6.0.0	1.1.2.9	Harmony	2.4.1		
+6620682	LocalAI.TimberbornSettlementStats		Settlement Stats	Settlement Stats	0.8.4.0	1.1.2.9	Harmony	2.4.1		
+6620682	LocalAI.TimberbornSettlementStats		Settlement Stats	Settlement Stats	0.8.4.0	1.1.2.9	LocalAI.TimberbornBetterStatistics	0.3.1.0		
 6620685	LocalAI.TimberbornBetterToolbar		Better Toolbar	Better Toolbar	0.6.11.0	1.1.2.9	Harmony	2.4.1		
 6621391	LocalAI.NewStairs		New Stairs	New Stairs	0.1.1.2	1.1.2.9			LocalAI.TimberbornBetterToolbar	0.6.8.0
 6621396	LocalAI.ReinforcedDams		Reinforced Dams	Reinforced Dams	0.2.4.1	1.1.2.9	Harmony	2.4.1		
 6621396	LocalAI.ReinforcedDams		Reinforced Dams	Reinforced Dams	0.2.4.1	1.1.2.9			eMka.ModSettings	1.1.1
 6621396	LocalAI.ReinforcedDams		Reinforced Dams	Reinforced Dams	0.2.4.1	1.1.2.9			LocalAI.TimberbornBetterToolbar	0.6.8.0
+6625133	Grummfy.DeepDynamite		Deep Dynamite	Deep Dynamite	1.0.0	1.1.2.9				
+6625156	LocalAI.TimberbornBetterStatistics		Better Statistics	Better Statistics	0.3.1.0	1.1.2.9	Harmony	2.4.1		
+6625565	GroundTypes		Ground Types	Ground Types	1.1.0.0	1.1.2.0	Harmony	2.3.3		
+6625772	Grummfy.DeepLadder		Deep Ladder	Deep Ladder	1.0.0	1.1.2.9	Tobbert.Ladder			
+6625772	Grummfy.DeepLadder		Deep Ladder	Deep Ladder	1.0.0	1.1.2.9			MoreTunnels	
+6625902	Grummfy.ResearchQueue		Research Queue	Research Queue	1.1.0	1.1.2.9				
