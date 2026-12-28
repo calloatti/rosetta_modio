@@ -687,9 +687,9 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 4904392	TImprove4Ui	version-0.7	TImprove 4 UI	TImprove 4 UI	7.10.2	0.7.0.0	eMka.ModSettings			
 4904392	TImprove4Ui	version-0.7	TImprove 4 UI	TImprove 4 UI	7.10.2	0.7.0.0	Harmony			
 4904392	TImprove4Ui	version-0.7	TImprove 4 UI	TImprove 4 UI	7.10.2	0.7.0.0	TimberUi			
-4904392	TImprove4Ui	version-1.1	TImprove 4 UI	TImprove 4 UI	11.0.2	1.1.1	eMka.ModSettings			
-4904392	TImprove4Ui	version-1.1	TImprove 4 UI	TImprove 4 UI	11.0.2	1.1.1	Harmony			
-4904392	TImprove4Ui	version-1.1	TImprove 4 UI	TImprove 4 UI	11.0.2	1.1.1	TimberUi			
+4904392	TImprove4Ui	version-1.1	TImprove 4 UI	TImprove 4 UI	11.0.3	1.1.1	eMka.ModSettings			
+4904392	TImprove4Ui	version-1.1	TImprove 4 UI	TImprove 4 UI	11.0.3	1.1.1	Harmony			
+4904392	TImprove4Ui	version-1.1	TImprove 4 UI	TImprove 4 UI	11.0.3	1.1.1	TimberUi			
 4904392	TImprove4Ui	version-1.0	TImprove 4 UI	TImprove 4 UI	10.2.0	1.0.0	eMka.ModSettings			
 4904392	TImprove4Ui	version-1.0	TImprove 4 UI	TImprove 4 UI	10.2.0	1.0.0	Harmony			
 4904392	TImprove4Ui	version-1.0	TImprove 4 UI	TImprove 4 UI	10.2.0	1.0.0	TimberUi	10.1.1		
@@ -1745,9 +1745,9 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 6490587	archipelago	version-1.1	Archipelago	Archipelago: Naval Expansion	1.1.0-0.2.0	1.1.0.0			ModdableWeathers	
 6490587	archipelago	version-1.1	Archipelago	Archipelago: Naval Expansion	1.1.0-0.2.0	1.1.0.0			acalc79.AlternativeWeatherSystem	
 6490587	archipelago	version-1.1	Archipelago	Archipelago: Naval Expansion	1.1.0-0.2.0	1.1.0.0			timberatlas	
-6494166	acalc79.PerformancePlus		Performance Plus (P+)	Performance Plus (P+)	1.1.0	1.1.2.0	Harmony	2.4.1		
-6494166	acalc79.PerformancePlus		Performance Plus (P+)	Performance Plus (P+)	1.1.0	1.1.2.0	T3MP	1.2.5		
-6494166	acalc79.PerformancePlus		Performance Plus (P+)	Performance Plus (P+)	1.1.0	1.1.2.0	eMka.ModSettings	1.1.1.0		
+6494166	acalc79.PerformancePlus		Performance Plus (P+)	Performance Plus (P+)	1.1.1	1.1.2.0	Harmony	2.4.1		
+6494166	acalc79.PerformancePlus		Performance Plus (P+)	Performance Plus (P+)	1.1.1	1.1.2.0	T3MP	1.2.5		
+6494166	acalc79.PerformancePlus		Performance Plus (P+)	Performance Plus (P+)	1.1.1	1.1.2.0	eMka.ModSettings	1.1.1.0		
 6496987	AllRev.PathRangeOptimizer		Path Range Optimizer	Path Range Optimizer	0.6.2.0	1.1.0.0	eMka.ModSettings	1.0.13.0		
 6496987	AllRev.PathRangeOptimizer		Path Range Optimizer	Path Range Optimizer	0.6.2.0	1.1.0.0	Harmony	2.4.1		
 6497105	Barbara.MerryChristmasBeavers		Merry Christmas Beavers	MerryChristmasBeavers	0.1.42.3	1.1.2.4	RealLights			
@@ -1830,8 +1830,8 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 6614662	SpiralPump		Spiral Pump	Spiral Pump	11.0.1	1.1.1	TimberUi			
 6614662	SpiralPump		Spiral Pump	Spiral Pump	11.0.1	1.1.1			ModdedFactionsBuildingSupport	
 6620059	ChristmasGift		Christmas Gift	Christmas Gift	11.0.0	1.1.1				
-6620592	LocalAI.LoadSpeed		Load Speed	Load Speed	0.17.17	1.1.2.9	Harmony	2.4.1		
-6620592	LocalAI.LoadSpeed		Load Speed	Load Speed	0.17.17	1.1.2.9	eMka.ModSettings	1.1.1.0		
+6620592	LocalAI.LoadSpeed		Speed Load	Speed Load	0.19.2	1.1.2.9	Harmony	2.4.1		
+6620592	LocalAI.LoadSpeed		Speed Load	Speed Load	0.19.2	1.1.2.9	eMka.ModSettings	1.1.1.0		
 6620613	LocalAI.TimberbornAttachedStorage		Attached Storage	Attached Storage	0.4.6.3	1.1.2.9	Harmony	2.4.1		
 6620613	LocalAI.TimberbornAttachedStorage		Attached Storage	Attached Storage	0.4.6.3	1.1.2.9			LocalAI.TimberbornBetterToolbar	0.6.8.0
 6620676	Isaac.DecorAndLeisure		Decor and Leisure	Decor and Leisure	0.31.3	1.1.2.9			LocalAI.TimberbornBetterToolbar	0.6.8.0
@@ -1848,3 +1848,7 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 6625772	Grummfy.DeepLadder		Deep Ladder	Deep Ladder	1.0.0	1.1.2.9	Tobbert.Ladder			
 6625772	Grummfy.DeepLadder		Deep Ladder	Deep Ladder	1.0.0	1.1.2.9			MoreTunnels	
 6625902	Grummfy.ResearchQueue		Research Queue	Research Queue	1.1.0	1.1.2.9				
+6630150	LocalAI.HousesAndDecorations		Houses and Decorations	Houses and Decorations	0.2.8.1	1.1.2.9	Harmony	2.4.1		
+6630150	LocalAI.HousesAndDecorations		Houses and Decorations	Houses and Decorations	0.2.8.1	1.1.2.9			eMka.ModSettings	1.1.1
+6630150	LocalAI.HousesAndDecorations		Houses and Decorations	Houses and Decorations	0.2.8.1	1.1.2.9			LocalAI.TimberbornBetterToolbar	0.6.8.0
+6630150	LocalAI.HousesAndDecorations		Houses and Decorations	Houses and Decorations	0.2.8.1	1.1.2.9			LocalAI.PackageAnimation	0.1.0.0
