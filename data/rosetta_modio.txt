@@ -1852,3 +1852,10 @@ PublishedFileID	Id	Directory_Name	Name	Title	Version	MinimumGameVersion	Required
 6630150	LocalAI.HousesAndDecorations		Houses and Decorations	Houses and Decorations	0.2.8.1	1.1.2.9			eMka.ModSettings	1.1.1
 6630150	LocalAI.HousesAndDecorations		Houses and Decorations	Houses and Decorations	0.2.8.1	1.1.2.9			LocalAI.TimberbornBetterToolbar	0.6.8.0
 6630150	LocalAI.HousesAndDecorations		Houses and Decorations	Houses and Decorations	0.2.8.1	1.1.2.9			LocalAI.PackageAnimation	0.1.0.0
+6631615	LocalAI.PackageAnimation		Package Animation	Package Animation	0.1.2.0	1.1.2.9			eMka.ModSettings	1.1.1
+6631641	LocalAI.BeaverKit		Package Beaver	Package Beaver	0.9.0.2	1.1.2.9	Harmony	2.4.1		
+6631641	LocalAI.BeaverKit		Package Beaver	Package Beaver	0.9.0.2	1.1.2.9			eMka.ModSettings	1.1.1
+6632674	LilleItemOriginsMod	version-1.0	Item Origins	Item Origins	1.1.0.0	1.1.0.0	Harmony	2.4.1		
+6632767	LocalAI.TimberbornBetterMaps		Better Maps	Better Maps	0.2.3.2	1.1.2.9				
+6633093	LocalAI.DapperBeavers		Better Beavers	Better Beavers	0.2.0.2	1.1.2.9	LocalAI.BeaverKit	0.9.0.0		
+6633093	LocalAI.DapperBeavers		Better Beavers	Better Beavers	0.2.0.2	1.1.2.9			eMka.ModSettings	1.1.1
